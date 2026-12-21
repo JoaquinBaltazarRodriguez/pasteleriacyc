@@ -1,0 +1,102 @@
+﻿<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C &amp; C Pastelería | Tortas personalizadas en Posadas</title>
+<meta name="description" content="Tortas personalizadas, productos dulces y packaging en Posadas, Misiones. Consultá por WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header><div class="w">
+  <a class="logo" href="#inicio"><img src="img/logo.png" alt="C &amp; C Pastelería, inicio"></a>
+  <button id="menu" aria-expanded="false">Menú</button>
+  <nav><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a><a href="#pedido">Pedí tu torta</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="w">
+  <div>
+    <p class="lema">Endulzamos tus momentos</p>
+    <h1>Tortas hechas para tu momento</h1>
+    <p>Pastelería y panadería en Posadas. Contanos qué querés festejar y armamos tu torta a medida.</p>
+    <div class="acciones">
+      <a class="btn" href="#pedido">Cotizar mi torta</a>
+      <a class="btn alt" href="#productos">Ver productos</a>
+    </div>
+  </div>
+  <div class="foto arco" id="portada" role="img" aria-label="Torta destacada de C &amp; C"></div>
+</div></section>
+
+<section id="productos"><div class="w">
+  <h2>Lo que sale de nuestra cocina</h2>
+  <p>Tocá una foto para verla en grande y consultar.</p>
+  <div class="filtros" id="filtros"></div>
+  <div class="grid" id="galeria"></div>
+</div></section>
+
+<section class="nosotros" id="nosotros"><div class="w dos">
+  <div>
+    <h2>Detrás de C &amp; C</h2>
+    <p>Somos un emprendimiento de Posadas. Preparamos tortas, productos de panadería y presentaciones pensadas para regalar y compartir. Trabajamos con productos de calidad. Ideal para disfrutar en familia, eventos, fiestas, cumpleaños y más.</p>
+  </div>
+  <ul>
+    <li><h3>A tu medida</h3>Elegís tamaño, sabor, relleno y decoración.</li>
+    <li><h3>Presentación cuidada</h3>El packaging acompaña lo que va adentro.</li>
+    <li><h3>Trato directo</h3>Coordinás tu pedido hablando con nosotros.</li>
+  </ul>
+</div></section>
+
+<section class="pedido" id="pedido"><div class="w">
+  <h2>Cómo pedir tu torta</h2>
+  <ol class="pasos">
+    <li><h3>Contanos tu idea</h3>Completá el formulario de abajo.</li>
+    <li><h3>Recibí el precio</h3>Te respondemos por WhatsApp según lo que pediste.</li>
+    <li><h3>Confirmá</h3>Acordamos detalles, fecha y forma de pago.</li>
+    <li><h3>Disfrutala</h3>Coordinamos el retiro o la entrega.</li>
+  </ol>
+  <div class="cot">
+    <form id="form">
+      <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Fecha del festejo<input name="fecha" type="date" required></label>
+      <label>Porciones<select name="porc" id="porc"></select></label>
+      <label>Bizcochuelo<select name="sabor"><option>Vainilla</option><option>Chocolate</option><option>A conversar</option></select></label>
+      <label>Relleno<select name="relleno"><option>Dulce de leche</option><option>Crema y frutas</option><option>Ganache de chocolate</option><option>A conversar</option></select></label>
+      <label>Ocasión<select name="ocasion"><option>Cumpleaños</option><option>Casamiento</option><option>Bautismo</option><option>Otra</option></select></label>
+      <label class="full">Decoración o idea<textarea name="idea" rows="3" placeholder="Colores, temática, nombre en la torta…"></textarea></label>
+      <button class="btn full">Revisar mi consulta</button>
+    </form>
+    <aside class="vista" aria-live="polite">
+      <div class="torta" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h3 id="resumen"></h3>
+      <p id="precio"></p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="contacto" id="contacto"><div class="w dos">
+  <div>
+    <h2>Hablemos de tu pedido</h2>
+    <p style="margin-bottom:1.5rem">Consultá precios, disponibilidad o cualquier duda.</p>
+    <a class="btn wa" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+  <ul class="datos" id="datos"></ul>
+</div></section>
+</main>
+<footer><img src="img/logo.png" alt="" width="90"><br>C &amp; C Pastelería, Posadas, Misiones</footer>
+<a class="btn flot wa" target="_blank" rel="noopener">WhatsApp</a>
+
+<dialog id="modal" aria-labelledby="mt">
+  <div class="foto" id="mf"></div>
+  <h3 id="mt"></h3><p id="md"></p><pre id="mm" hidden></pre>
+  <div class="acciones" style="margin-top:1rem">
+    <a class="btn" id="ok" target="_blank" rel="noopener"></a>
+    <button class="btn alt" id="ant">Anterior</button><button class="btn alt" id="sig">Siguiente</button>
+    <button class="btn alt" id="cerrar">Cerrar</button>
+  </div>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>

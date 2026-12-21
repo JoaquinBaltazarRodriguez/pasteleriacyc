@@ -1,0 +1,78 @@
+:root{--beige:#DCCBB6;--arena:#E9DECF;--blanco:#FEFCF8;--crema:#F5EFE4;--marron:#594437;--suave:#7B6658;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif;background:var(--blanco);color:var(--marron)}
+h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.08}
+h1{font-size:clamp(2.6rem,6.5vw,5rem)}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:.8rem}
+h3{font-size:1.35rem}
+a{color:inherit}
+.w{width:min(1140px,100% - 2.5rem);margin:auto}
+section{padding:clamp(4rem,9vw,7rem) 0}
+header{position:sticky;top:0;z-index:5;background:#FEFCF8ee;border-bottom:1px solid var(--arena);transition:box-shadow .3s}
+header.on{box-shadow:0 8px 24px #59443718}
+header .w{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:1rem}
+.logo{font-size:1.5rem;text-decoration:none}
+.logo img{height:46px;display:block}
+nav{display:flex;gap:1.8rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+#menu{display:none}
+.btn{display:inline-block;font:600 1rem "DM Sans",sans-serif;background:var(--marron);color:var(--blanco);border:1px solid var(--marron);border-radius:99px;padding:.85rem 1.6rem;cursor:pointer;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px #59443733}
+.btn.alt{background:transparent;color:var(--marron)}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #A4785A;outline-offset:3px}
+.hero{background:var(--crema);padding:clamp(3rem,7vw,5rem) 0}
+.hero .w,.dos{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.hero p{margin:1.4rem 0 2rem;max-width:32rem;font-size:1.2rem}
+.acciones{display:flex;flex-wrap:wrap;gap:.8rem}
+.foto{background:radial-gradient(circle at 30% 20%,var(--blanco),var(--arena) 45%,var(--beige));background-size:cover;background-position:center;display:grid;place-items:center;text-align:center;color:var(--suave);padding:1rem}
+.arco{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;outline:1px solid var(--beige);outline-offset:14px;animation:abrir 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes abrir{from{clip-path:inset(100% 0 0)}to{clip-path:inset(-20px)}}
+.filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0 2rem}
+.filtros button{font:inherit;color:inherit;background:none;border:1px solid var(--beige);border-radius:99px;padding:.4rem 1.2rem;cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--marron);color:var(--blanco);border-color:var(--marron)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.item{border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.item .foto{aspect-ratio:5/4;border-radius:14px;transition:transform .5s,box-shadow .5s}
+.item:hover .foto{transform:scale(1.025);box-shadow:0 18px 34px #59443730}
+.item h3{margin-top:.8rem}
+.nosotros{background:var(--arena)}
+.nosotros ul{list-style:none}
+.nosotros li{padding:1.3rem 0;border-top:1px solid var(--beige)}
+.pedido{background:var(--crema)}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;list-style:none;counter-reset:p;margin:2rem 0 3.5rem}
+.pasos li{counter-increment:p;border-top:2px solid var(--beige);padding-top:1rem}
+.pasos li::before{content:counter(p);font:2.4rem "Playfair Display",serif;display:block}
+.cot{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;background:var(--blanco);border-radius:24px;padding:clamp(1.2rem,4vw,2.5rem)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:600;font-size:.95rem}
+.full{grid-column:1/-1}
+input,select,textarea{font:400 1rem "DM Sans",sans-serif;color:var(--marron);background:var(--blanco);border:1px solid var(--beige);border-radius:10px;padding:.75rem;width:100%}
+.vista{background:var(--arena);border-radius:16px;padding:1.5rem;text-align:center;display:flex;flex-direction:column;justify-content:flex-end;gap:1rem}
+.torta{display:flex;flex-direction:column;align-items:center;border-bottom:6px solid var(--marron);min-height:170px;justify-content:flex-end}
+.torta i{height:50px;border-radius:12px 12px 3px 3px;background:linear-gradient(var(--blanco) 30%,var(--beige) 30%);border:1px solid var(--suave);transition:width .5s,height .5s,opacity .4s}
+.contacto{background:var(--marron);color:var(--blanco)}
+.contacto .btn{background:var(--blanco);color:var(--marron)}
+.datos{list-style:none}
+.datos li{padding:1rem 0;border-bottom:1px solid #DCCBB655}
+footer{text-align:center;padding:2rem 1rem 6rem;background:var(--crema)}
+dialog{margin:auto;border:0;border-radius:20px;padding:1.5rem;width:min(520px,100% - 2rem);background:var(--blanco);color:var(--marron)}
+dialog[open]{animation:entra .35s ease}
+dialog::backdrop{background:#2b1f18b0;backdrop-filter:blur(4px)}
+@keyframes entra{from{opacity:0;transform:translateY(18px) scale(.97)}}
+dialog .foto{aspect-ratio:1;max-height:52vh;width:100%;border-radius:12px;margin-bottom:1rem;background-size:contain;background-repeat:no-repeat}
+dialog pre{white-space:pre-wrap;font:inherit;background:var(--crema);padding:1rem;border-radius:12px;margin:1rem 0;max-height:45vh;overflow:auto}
+.flot{position:fixed;right:1rem;bottom:1rem;z-index:6;box-shadow:0 8px 24px #0004}
+@media(max-width:820px){
+.hero .w,.dos,.cot{grid-template-columns:1fr}
+.grid,.pasos{grid-template-columns:1fr 1fr}
+.arco{width:min(100% - 30px,360px);margin:auto}
+#menu{display:block;background:none;border:0;font:600 1rem "DM Sans",sans-serif;color:inherit}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--blanco);flex-direction:column;padding:1.2rem}
+nav.open{display:flex}
+}
+@media(max-width:500px){form,.pasos{grid-template-columns:1fr}.grid{gap:.7rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.hero .lema{font:500 1.7rem Parisienne,cursive;margin:0 0 .6rem}

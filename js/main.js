@@ -1,6 +1,6 @@
-/* ===== EDITAR ACÁ ===== */
+﻿/* ===== EDITAR ACÁ ===== */
 const CONFIG={
-  whatsapp:"5493760000000",          // 549 + área + número, sin espacios
+  whatsapp:"5493764728174",          // 549 + área + número, sin espacios
   instagram:"",                      // usuario sin @
   direccion:"Posadas, Misiones",
   horario:"A confirmar",
@@ -74,8 +74,8 @@ form.onsubmit=e=>{
   $("#mm").textContent=msg;ok.textContent="Enviar por WhatsApp";ok.href=wa(msg);modo(false);
 };
 
-const datos=[["Dirección",CONFIG.direccion],["Horario",CONFIG.horario],["Instagram",CONFIG.instagram&&"@"+CONFIG.instagram]];
+const datos=[["Dirección",CONFIG.direccion],["Horario",CONFIG.horario],["WhatsApp","+54 9 3764 72-8174"],["Instagram",CONFIG.instagram&&"@"+CONFIG.instagram]];
 datos.filter(d=>d[1]).forEach(([k,v])=>{
   const li=document.createElement("li");li.textContent=`${k}: ${v}`;
-  if(k==="Instagram"){const a=document.createElement("a");a.href="https://instagram.com/"+CONFIG.instagram;a.textContent=li.textContent;li.replaceChildren(a)}
+  if(k==="Instagram"){const a=document.createElement("a");a.href="https://instagram.com/"+CONFIG.instagram;a.textContent=li.textContent;li.replaceChildren(a)}else if(k==="WhatsApp"){const a=document.createElement("a");a.href=wa("¡Hola C & C! Quiero hacer una consulta.");a.target="_blank";a.rel="noopener";a.textContent=li.textContent;li.replaceChildren(a)}
   $("#datos").append(li)});

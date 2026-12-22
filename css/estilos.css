@@ -1,8 +1,8 @@
-:root{--beige:#DCCBB6;--arena:#E9DECF;--blanco:#FEFCF8;--crema:#F5EFE4;--marron:#594437;--suave:#7B6658;color-scheme:light}
+﻿:root{--beige:#DCCBB6;--arena:#E9DECF;--blanco:#FEFCF8;--crema:#F5EFE4;--marron:#594437;--suave:#7B6658;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif;background:var(--blanco);color:var(--marron)}
-h1,h2,h3,.logo{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.08}
+body{font:400 1.05rem/1.65 "Source Sans 3",system-ui,sans-serif;background:var(--blanco);color:var(--marron)}
+h1,h2,h3,.logo{font-family:"Source Sans 3",sans-serif;font-weight:700;line-height:1.08}
 h1{font-size:clamp(2.6rem,6.5vw,5rem)}
 h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:.8rem}
 h3{font-size:1.35rem}
@@ -18,7 +18,7 @@ nav{display:flex;gap:1.8rem}
 nav a{text-decoration:none}
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
 #menu{display:none}
-.btn{display:inline-block;font:600 1rem "DM Sans",sans-serif;background:var(--marron);color:var(--blanco);border:1px solid var(--marron);border-radius:99px;padding:.85rem 1.6rem;cursor:pointer;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.btn{display:inline-block;font:600 1rem "Source Sans 3",sans-serif;background:var(--marron);color:var(--blanco);border:1px solid var(--marron);border-radius:99px;padding:.85rem 1.6rem;cursor:pointer;text-decoration:none;transition:transform .25s,box-shadow .25s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px #59443733}
 .btn.alt{background:transparent;color:var(--marron)}
 [hidden]{display:none!important}
@@ -44,12 +44,12 @@ nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .pedido{background:var(--crema)}
 .pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;list-style:none;counter-reset:p;margin:2rem 0 3.5rem}
 .pasos li{counter-increment:p;border-top:2px solid var(--beige);padding-top:1rem}
-.pasos li::before{content:counter(p);font:2.4rem "Playfair Display",serif;display:block}
+.pasos li::before{content:counter(p);font:2.4rem "Source Sans 3",sans-serif;display:block}
 .cot{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;background:var(--blanco);border-radius:24px;padding:clamp(1.2rem,4vw,2.5rem)}
 form{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 label{display:grid;gap:.3rem;font-weight:600;font-size:.95rem}
 .full{grid-column:1/-1}
-input,select,textarea{font:400 1rem "DM Sans",sans-serif;color:var(--marron);background:var(--blanco);border:1px solid var(--beige);border-radius:10px;padding:.75rem;width:100%}
+input,select,textarea{font:400 1rem "Source Sans 3",sans-serif;color:var(--marron);background:var(--blanco);border:1px solid var(--beige);border-radius:10px;padding:.75rem;width:100%}
 .vista{background:var(--arena);border-radius:16px;padding:1.5rem;text-align:center;display:flex;flex-direction:column;justify-content:flex-end;gap:1rem}
 .torta{display:flex;flex-direction:column;align-items:center;border-bottom:6px solid var(--marron);min-height:170px;justify-content:flex-end}
 .torta i{height:50px;border-radius:12px 12px 3px 3px;background:linear-gradient(var(--blanco) 30%,var(--beige) 30%);border:1px solid var(--suave);transition:width .5s,height .5s,opacity .4s}
@@ -69,10 +69,10 @@ dialog pre{white-space:pre-wrap;font:inherit;background:var(--crema);padding:1re
 .hero .w,.dos,.cot{grid-template-columns:1fr}
 .grid,.pasos{grid-template-columns:1fr 1fr}
 .arco{width:min(100% - 30px,360px);margin:auto}
-#menu{display:block;background:none;border:0;font:600 1rem "DM Sans",sans-serif;color:inherit}
+#menu{display:block;background:none;border:0;font:600 1rem "Source Sans 3",sans-serif;color:inherit}
 nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--blanco);flex-direction:column;padding:1.2rem}
 nav.open{display:flex}
 }
 @media(max-width:500px){form,.pasos{grid-template-columns:1fr}.grid{gap:.7rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.hero .lema{font:500 1.7rem Parisienne,cursive;margin:0 0 .6rem}
+.hero .lema{font:500 1.7rem "Source Sans 3",sans-serif;margin:0 0 .6rem}
